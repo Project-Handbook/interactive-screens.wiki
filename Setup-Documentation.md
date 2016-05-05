@@ -1,17 +1,21 @@
 ## Document changelog
-2016-04-28 : Creation
-2016-05-05 : Added introduction, setup process 
+* 2016-04-28 : Creation
+* 2016-05-05 : Added introduction, setup process 
 
 ### TODO List
-- Bring up the right-clicking script ...
-- Bring up the CORS enabling extension ...
-- 
+- Disable right-clicking in Windows 10
+- Techinical dependencies?
+- NUC setup?
+- Screen setup?
+- ...
 
 # Introduction
 This document is meant for administrators for the CScreens. In order to fully grasp all the details some technical knownledge is required. 
 The first section is about the process of setting  up a new screen in a new location.
 
-# Summary
+# Glossary
+- CORS extension
+In order for the web app to work we need to enable [*cross-domain resource sharing*](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing). This can by done by a extension to Chrome but if the Chrome is started from our script this is not necessary.
 
 
 # Setup Process
