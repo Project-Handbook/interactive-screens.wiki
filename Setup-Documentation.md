@@ -26,10 +26,17 @@ In order to wallmount the display you will require a VESA mount that. Other than
 
 2. In order to disable right-clicking, go to the Control Panel, select Pen and Touch, select press and hold under touch action, click on settings, uncheck "enable press and hold for right-clicking".
 
-3. Locate the startup script in the repository (/scripts/windows/startup.bat) and run it by double clicking or right-clicking (Run as Administrator). This script will start Chrome in fullscreen mode with the client's [URL](http://project-handbook.github.io/interactive-screens/). The web app will by default open upp the setup if this is the first time you run the web app, if it should fail all you need to do is append the string 'setup' to the end of the URL. By this point you should be looking at the setup page.
+3. Locate the startup script in the repository (/scripts/windows/startup.bat) and run it by double clicking or right-clicking (Run as Administrator). This script will start Chrome in fullscreen mode with the client's [URL](http://project-handbook.github.io/interactive-screens/). The web app will by default open up the setup if this is the first time you run the web app, if it should fail all you need to do is append the string 'setup' to the end of the URL. By this point you should be looking at the setup page.
 ![Setup Process]()
 
-4. 
+4. Fill in the information relevant. 
+All fields are explained in more detail below, note that the order might not be corresponding to the web app.
+- Title of the screen: This is the text at the top of the screen. 
+- Position of the screen: This map view displays the KTH main campus on Valhallavägen. In order to know where the screen is in the building and campus you will need to provided it's coordinates. This is done by clicking on the position on the map. The coordinates will be displayed below for manual manipulation. 
+
+5. At the bottom of the page is two button; 'Load' and 'Save'. 
+* Save takes all the information in all of the fields and safes them. After hitting this button the web app will navigate to the Home tab. If you ever want to go back to the setup append the string '/setup' to the URL in the url bar of the browser.
+* Load takes all the previous information you might have entered at a previous setup and populates all the fields. This is how you would edit information on the screen. 
 
 ### Software Stack
 - Windows 10
