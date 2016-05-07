@@ -22,6 +22,9 @@ In order to wallmount the display you will require a VESA mount that. Other than
 - Ethernet cable/WiFi enabled device: Recommended is using with a ethernet cable to provided stable internet access.
 
 ## Software
+Every 5 minutes the web app will reload the page and navigate to the Home tab. If the hardware loses internet access it will thus show a empty page.
+
+### Setup Process
 1. Make sure to update Windows 10 to it latest release. Then go to [here](http://www.elotouch.com/Support/Downloads/Driver/DriverDownload/Default.aspx) and install the latest drivers for the display. Follow the instructions on Elotouch.com in order to install the drivers.
 
 2. In order to disable right-clicking, go to the Control Panel, select Pen and Touch, select press and hold under touch action, click on settings, uncheck "enable press and hold for right-clicking".
@@ -33,12 +36,22 @@ In order to wallmount the display you will require a VESA mount that. Other than
 All fields are explained in more detail below, note that the order might not be corresponding to the web app.
 - Title of the screen: This is the text at the top of the screen. 
 - Position of the screen: This map view displays the KTH main campus on Valhallavägen. In order to know where the screen is in the building and campus you will need to provided it's coordinates. This is done by clicking on the position on the map. The coordinates will be displayed below for manual manipulation. 
+- Address: This is the nearest street address of the screen.
+- Postal code: Self-explanatory.
+- City: Self-explanatory.
+- Telephone number: This will be the number be displayed to the visitors in the sidebar to the right.
+- Telephone number for deliveries: This will be the number displayed to the visitors in the sidebar to the right. The telehpone number given here should be to which all the delivery mans should be calling when searching for someone.
+- Nearby Departments: Here you will add the nearby departments name for example 'HR', 'Finance', after entering the name of the department click 'Add' and this will add the department's name to the list shown under 'Nearest department'.
+- Nearest department: Here you will select the department to which this screen belongs to. It will be displayed in the sidebar to the right in bold together with the other ones in the list. In order to remove a department's name from the list click the 'Remove' button to the right. 
+- Opening hours: In some places the screens might want to show the opening hours of nearest department. 
+* Show opening hours?: The opening hours can be enable and disable with this checkbox. If this is enabled it will show a opening hour and closing hour textbox for each day of the week. 
+* Closed: If this checkbox is enabled no opening hours will be displayed for the day it will simply state 'Closed' on that day specified.
 
 5. At the bottom of the page is two button; 'Load' and 'Save'. 
 * Save takes all the information in all of the fields and safes them. After hitting this button the web app will navigate to the Home tab. If you ever want to go back to the setup append the string '/setup' to the URL in the url bar of the browser.
 * Load takes all the previous information you might have entered at a previous setup and populates all the fields. This is how you would edit information on the screen. 
 
-### Software Stack
+#### Software Stack
 - Windows 10
 - Chrome 
 
