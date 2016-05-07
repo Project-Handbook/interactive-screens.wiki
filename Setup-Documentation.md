@@ -22,7 +22,7 @@ In order to wallmount the display you will require a VESA mount that. Other than
 - Ethernet cable/WiFi enabled device: Recommended is using with a ethernet cable to provided stable internet access.
 
 ## Software
-Every 5 minutes the web app will reload the page and navigate to the Home tab. If the hardware loses internet access it will thus show a empty page.
+Every 5 minutes the web app will reload the page and navigate to the Home tab. If the hardware loses internet access it will thus show a empty page and will need to be reloaded manually. 
 
 ### Setup Process
 1. Make sure to update Windows 10 to it latest release. Then go to [here](http://www.elotouch.com/Support/Downloads/Driver/DriverDownload/Default.aspx) and install the latest drivers for the display. Follow the instructions on Elotouch.com in order to install the drivers.
