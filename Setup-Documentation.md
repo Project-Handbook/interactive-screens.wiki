@@ -36,6 +36,8 @@ Every 5 minutes the web app will reload the page and navigate to the Home tab. I
 All fields are explained in more detail below, note that the order might not be corresponding to the web app.
    * Title of the screen: This is the text at the top of the screen. 
    * Position of the screen: This map view displays the KTH main campus on Valhallavägen. In order to know where the screen is in the building and campus you will need to provided it's coordinates. This is done by clicking on the position on the map. The coordinates will be displayed below for manual manipulation. 
+   * Choose school: Sets the school in which to look for departments in the selector below.
+   * Default department: Selection here will show all the people working in the department when clicking the People tab. 
    * Address: This is the nearest street address of the screen.
    * Postal code: Self-explanatory.
    * City: Self-explanatory.
