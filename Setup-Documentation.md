@@ -2,24 +2,38 @@
 * 2016-04-28 : Creation
 * 2016-05-05 : Added introduction, setup process 
 
-### TODO List
-- Disable right-clicking in Windows 10
-- Techinical dependencies?
-- NUC setup?
-- Screen setup?
-- ...
-
 # Introduction
-This document is meant for administrators for the CScreens. In order to fully grasp all the details some technical knownledge is required. 
-The first section is about the process of setting  up a new screen in a new location.
+This document is meant for administrators for the CScreens. In order to fully grasp all the details some technical knownledge is required. The target platform for the web app is Chrome running on Windows 10 (2016-05-07). It is possible to run the web app on other platforms such as Firefox on Linux (Ubuntu) but this is not tested and not guaranteed to work.
 
 # Glossary
 - CORS extension
 In order for the web app to work we need to enable [*cross-domain resource sharing*](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing). This can by done by a extension to Chrome but if the Chrome is started from our script this is not necessary.
 
 
-# Setup Process
-Locate the startup script (*START UP SCRIPT NAME HERE*) and run it by double clicking or right-clicking (Run as Administrator). This script will start Chrome in fullscreen mode with the client's [URL](http://project-handbook.github.io/interactive-screens/). The web app will by default open upp the setup if this is the first time you run the web app, if it should fail all you need to do is append the string 'setup' to the end of the URL. By this point you should be looking at the setup page.
+# Setup process
+
+## Hardware
+In order to wallmount the display you will require a VESA mount that. Other than that there are not any specific requirements on the hardware.
+
+### Hardware Stack
+- Display: Elo 3243L from Elo TouchSystem, 32" touch display ([user manual](http://media.elotouch.com/pdfs/manuals/SW601960.pdf))
+- VESA mount for the display.
+- Computer: Anything capable of running Windows 10 and provided a DVI cable to the display will suffice. 
+- Ethernet cable/WiFi enabled device: Recommended is using with a ethernet cable to provided stable internet access.
+
+## Software
+1. Make sure to update Windows 10 to it latest release. Then go to [here](http://www.elotouch.com/Support/Downloads/Driver/DriverDownload/Default.aspx) and install the latest drivers for the display. Follow the instructions on Elotouch.com in order to install the drivers.
+
+2. In order to disable right-clicking, go to the Control Panel, select Pen and Touch, select press and hold under touch action, click on settings, uncheck "enable press and hold for right-clicking".
+
+3. Locate the startup script in the repository (/scripts/windows/startup.bat) and run it by double clicking or right-clicking (Run as Administrator). This script will start Chrome in fullscreen mode with the client's [URL](http://project-handbook.github.io/interactive-screens/). The web app will by default open upp the setup if this is the first time you run the web app, if it should fail all you need to do is append the string 'setup' to the end of the URL. By this point you should be looking at the setup page.
 ![Setup Process]()
 
-## 
+4. 
+
+### Software Stack
+- Windows 10
+- Chrome 
+
+# Hosting 
+Since the client is a web application it needs to have a server in order to deliver the HTML, CSS and Javascript to the clients. At this point in time the hosting provider is Github Pages which is a free static hosting provider for Github repository projects. Any host that supports providing static web resources, a majority of hosts do, will be suitable host for the web application.
