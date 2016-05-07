@@ -18,7 +18,7 @@ In order to wallmount the display you will require a VESA mount that. Other than
 ### Hardware Stack
 - Display: Elo 3243L from Elo TouchSystem, 32" touch display ([user manual](http://media.elotouch.com/pdfs/manuals/SW601960.pdf))
 - VESA mount for the display.
-- Computer: Anything capable of running Windows 10 and provided a DVI cable to the display will suffice. 
+- Computer: Anything capable of running Windows 10 and provided a DVI cable to the display will suffice, [example](https://www.inet.se/produkt/1450050/intel-nuc-i5-6260u-skylake-2-5/#specs). Note that the RAM, harddrive and operating system will need to be purchased separately.
 - Ethernet cable/WiFi enabled device: Recommended is using with a ethernet cable to provided stable internet access.
 
 ## Software
