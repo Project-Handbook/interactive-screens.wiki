@@ -48,8 +48,8 @@ All fields are explained in more detail below, note that the order might not be 
 * Closed: If this checkbox is enabled no opening hours will be displayed for the day it will simply state 'Closed' on that day specified.
 
 5. At the bottom of the page is two button; 'Load' and 'Save'. 
-* Save takes all the information in all of the fields and safes them. After hitting this button the web app will navigate to the Home tab. If you ever want to go back to the setup append the string '/setup' to the URL in the url bar of the browser.
-* Load takes all the previous information you might have entered at a previous setup and populates all the fields. This is how you would edit information on the screen. 
+   * Save takes all the information in all of the fields and safes them. After hitting this button the web app will navigate to the Home tab. If you ever want to go back to the setup append the string '/setup' to the URL in the url bar of the browser.
+   * Load takes all the previous information you might have entered at a previous setup and populates all the fields. This is how you would edit information on the screen. 
 
 #### Software Stack
 - Windows 10
