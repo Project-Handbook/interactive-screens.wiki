@@ -1,6 +1,7 @@
 ## Document changelog
 * 2016-04-28 : Creation
 * 2016-05-05 : Added introduction, setup process 
+* 2016-06-18 : Added two additional steps to setup process
 
 # Introduction
 This document is meant for administrators for the CScreens. In order to fully grasp all the details some technical knownledge is required. The target platform for the web app is Chrome running on Windows 10 (2016-05-07). It is possible to run the web app on other platforms such as Firefox on Linux (Ubuntu) but this is not tested and not guaranteed to work.
