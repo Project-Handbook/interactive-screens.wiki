@@ -79,10 +79,10 @@ Automatic startup is configured in the bios of the computer and not in windows.
 1. Start the computer and as soon as the first logo screen appears press F2. This can not be done with a bluetooth keyboard, but requires a wired keyboard connected with a USB port. 
 2. In the startup view press the advanced button in the bios interface and go to the power menu.
 3. Check the box for **Wake System from S5**.
-* **Wakeup Date** shall be set to 0 which means that the automatic startup will occur daily.
-* **Wakeup Hour** select wakeup hour (24h-format).
-* **Wakeup Minute** select wakeup minute. 
-* **Wakeup Second** select wakeup second. 
+   * **Wakeup Date** shall be set to 0 which means that the automatic startup will occur daily.
+   * **Wakeup Hour** select wakeup hour (24h-format).
+   * **Wakeup Minute** select wakeup minute. 
+   * **Wakeup Second** select wakeup second. 
 4. Press the exit and save button (F10).
 
 #### Software Stack
