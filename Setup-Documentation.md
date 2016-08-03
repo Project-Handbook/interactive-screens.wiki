@@ -58,6 +58,28 @@ All fields are explained in more detail below, note that the order might not be 
    * Save takes all the information in all of the fields and safes them. After hitting this button the web app will navigate to the Home tab. If you ever want to go back to the setup append the string '/setup' to the URL in the url bar of the browser.
    * Load takes all the previous information you might have entered at a previous setup and populates all the fields. This is how you would edit information on the screen. 
 
+### Automatic shutdown and startup of computer running windows
+#Shutdown
+1. Open task scheduler in windows.
+2. Click on "Create Basic Task..." under the "Actions" menu located on the left hand side in the task scheduler.
+3. Enter a name for the task to be created (e.g. "Daily Shutdown) and optionally a description of the task. Then click next.
+4. Choose the "Daily" (Default option) radio button and click next.
+5. Choose the starting date and the time of the day you wish to shutdown the computer on a daily basis. The "Synchronize across time zones" option can be left unchecked and the "Recur every days" option shall be set to 1. Click next.
+6. Choose the "Start a program" radio button and click next.
+7. Under "Program/script" enter the following "C:\Windows\System32\shutdown.exe" or located the shutdown executable using the browse button. In the "Add arguments(optional)" field enter "-s -t 00". The "Start in(optional) field shall be left blank. Press the next button and in the next view push the finish button.
+
+Automatic shutdown is now configured and will be executed daily, every day until the task created is disabled by the user. 
+
+#Startup 
+
+Automatic startup is configured in the bios of the computer and not in windows. 
+
+1. Start the computer and as soon as the first logo screen appears press F2. This can not be done with a bluetooth keyboard, but requires a wired keyboard connected with a USB port. 
+3. In the startup view press the advanced button in the bios interface.
+4. In the advanced view press power. 
+
+
+
 #### Software Stack
 - Windows 10
 - Chrome 
