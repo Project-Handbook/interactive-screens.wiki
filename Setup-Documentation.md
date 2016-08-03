@@ -2,6 +2,8 @@
 * 2016-04-28 : Creation
 * 2016-05-05 : Added introduction, setup process 
 * 2016-06-18 : Added two additional steps to setup process
+* 2016-08-03 : Added instruction on how to configure automatic startup and shutdown using a Intel NUC computer and windows. 
+
 
 # Introduction
 This document is meant for administrators for the CScreens. In order to fully grasp all the details some technical knownledge is required. The target platform for the web app is Chrome running on Windows 10 (2016-05-07). It is possible to run the web app on other platforms such as Firefox on Linux (Ubuntu) but this is not tested and not guaranteed to work.
@@ -61,12 +63,12 @@ All fields are explained in more detail below, note that the order might not be 
 ### Automatic shutdown and startup of computer running windows
 #Shutdown
 1. Open task scheduler in windows.
-2. Click on "Create Basic Task..." under the "Actions" menu located on the left hand side in the task scheduler.
-3. Enter a name for the task to be created (e.g. "Daily Shutdown) and optionally a description of the task. Then click next.
-4. Choose the "Daily" (Default option) radio button and click next.
-5. Choose the starting date and the time of the day you wish to shutdown the computer on a daily basis. The "Synchronize across time zones" option can be left unchecked and the "Recur every days" option shall be set to 1. Click next.
-6. Choose the "Start a program" radio button and click next.
-7. Under "Program/script" enter the following "C:\Windows\System32\shutdown.exe" or located the shutdown executable using the browse button. In the "Add arguments(optional)" field enter "-s -t 00". The "Start in(optional) field shall be left blank. Press the next button and in the next view push the finish button.
+2. Click on **Create Basic Task...** under the **Actions** menu located on the left hand side in the task scheduler.
+3. Enter a name for the task to be created (e.g. "Daily Shutdown") and optionally a description of the task. Then click next.
+4. Choose the **Daily** (Default option) radio button and click next.
+5. Choose the starting date and the time of the day you wish to shutdown the computer on a daily basis. The **Synchronize across time zones** option can be left unchecked and the **Recur every days** option shall be set to 1. Click next.
+6. Choose the **Start a program** radio button and click next.
+7. Under "Program/script" enter **C:\Windows\System32\shutdown.exe** or locate the shutdown executable using the browse button. In the **Add arguments(optional)** field enter "-s -t 00".The **Start in(optional)** field shall be left blank. Press the next button and in the next view push the finish button.
 
 Automatic shutdown is now configured and will be executed daily, every day until the task created is disabled by the user. 
 
@@ -75,10 +77,13 @@ Automatic shutdown is now configured and will be executed daily, every day until
 Automatic startup is configured in the bios of the computer and not in windows. 
 
 1. Start the computer and as soon as the first logo screen appears press F2. This can not be done with a bluetooth keyboard, but requires a wired keyboard connected with a USB port. 
-3. In the startup view press the advanced button in the bios interface.
-4. In the advanced view press power. 
-
-
+2. In the startup view press the advanced button in the bios interface and go to the power menu.
+3. Check the box for **Wake System from S5**.
+* **Wakeup Date** shall be set to 0 which means that the automatic startup will occur daily.
+* **Wakeup Hour** select wakeup hour (24h-format).
+* **Wakeup Minute** select wakeup minute. 
+* **Wakeup Second** select wakeup second. 
+4. Press the exit and save button (F10).
 
 #### Software Stack
 - Windows 10
