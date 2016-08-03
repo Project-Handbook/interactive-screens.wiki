@@ -87,7 +87,7 @@ Automatic startup is configured in the bios of the computer and not in windows.
 
 #Autostart of web application.
 
-To start the web application automatically on start up follow the following steps.
+To start the web application automatically on startup, follow the following steps.
 
 1. To open the autostart folder start the windows command prompt, enter **shell:startup** and hit enter.
 2. Copy the **startup.bat** file (that can be found in the scripts folder in this github repository) to the startup folder. 
