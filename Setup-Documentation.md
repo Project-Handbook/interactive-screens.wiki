@@ -63,14 +63,14 @@ All fields are explained in more detail below, note that the order might not be 
 ### Automatic shutdown and startup of computer running windows
 #Shutdown
 1. Open task scheduler in windows.
-2. Click on **Create Basic Task...** under the **Actions** menu located on the left hand side in the task scheduler.
-3. Enter a name for the task to be created (e.g. "Daily Shutdown") and optionally a description of the task. Then click next.
-4. Choose the **Daily** (Default option) radio button and click next.
-5. Choose the starting date and the time of the day you wish to shutdown the computer on a daily basis. The **Synchronize across time zones** option can be left unchecked and the **Recur every days** option shall be set to 1. Click next.
-6. Choose the **Start a program** radio button and click next.
-7. Under "Program/script" enter **C:\Windows\System32\shutdown.exe** or locate the shutdown executable using the browse button. In the **Add arguments(optional)** field enter "-s -t 00".The **Start in(optional)** field shall be left blank. Press the next button and in the next view push the finish button.
+2. Click on **Create Task...** under the **Actions** menu located on the left hand side in the task scheduler.
+3. Under the **General** tab , enter a name for the task to be created (e.g. "Daily Shutdown") and optionally a description of the task. Choose the **Run whether user is logged in or not** option and make sure the checkbox for **Run with highest privileges** is checked.
+4. Under the **Triggers** tab, click on the **New..** button. Select the "Daily" radio button and choose a date and time that you wish the scheduled task shall be triggered for the first time (the task will then be triggered daily after the start date). 
+5. Under the **Actions** tab, click on **New..**. Under "Program/script" enter **C:\Windows\System32\shutdown.exe** or locate the shutdown executable using the browse button. In the **Add arguments(optional)** field enter "-s -t 00".The **Start in(optional)** field shall be left blank.
+6. Under **Conditions** menu check the "Wake the computer to run this task" checkbox. All other checkboxes in this menu shall be unchecked.
+7. Click **Ok** button
 
-Automatic shutdown is now configured and will be executed daily, every day until the task created is disabled by the user. 
+Automatic shutdown is now configured and will be executed daily, every day until the created task is disabled by the user. 
 
 #Startup 
 
